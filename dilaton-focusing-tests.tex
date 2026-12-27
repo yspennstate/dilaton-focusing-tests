@@ -1,0 +1,271 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,longtable,array,graphicx,caption}
+\usepackage[hidelinks,bookmarksnumbered]{hyperref}
+\usepackage{mathtools}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\captionsetup{hypcap=false,font=small,labelfont=bf,justification=raggedright,singlelinecheck=false}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\N}{\mathbb N}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\Var}{\operatorname{Var}}
+
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:\nolinkurl{#1}}}
+
+\newcommand{\D}{\mathcal D}
+\newcommand{\avg}[1]{\left\langle #1\right\rangle}
+\newcommand{\pos}[1]{\left(#1\right)_{+}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\J}{\mathcal J}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\cov}{\operatorname{Cov}}
+\newcommand{\atdef}[1]{\phantomsection\label{d:#1}}
+\newcommand{\eps}{\varepsilon}
+\setlength{\emergencystretch}{3em}
+\title{Local focusing tests for semiclassical dilaton gravity}
+\author{Yitzchak Shmalo\thanks{Einstein Institute of Mathematics and the Rachel and Selim Benin School of Computer Science and Engineering, The Hebrew University of Jerusalem, Jerusalem, Israel. Work done while in research partnership with Axia (BRAG Research Partnership).}}
+\date{27 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We express full and restricted focusing for an interval with one moving endpoint as two quadratic inequalities on field velocities. Assuming the strong two-dimensional quantum null energy condition, we prove that these signs suffice. For free bosons on a nonsingular branch we realize both extrema by characteristic data. The linear dilaton vacuum gives a full focusing violation at arbitrarily large area.
+\end{abstract}
+\section{Introduction}\label{sec:s1}
+When does a kinetic term guarantee focusing for all local solutions? Bousso, Fisher, Leichenauer and Wall \cite{BFLW} conjectured that the quantum expansion of generalized entropy never increases; Strominger and Thompson \cite{ST} had earlier proposed a quantum form of the Bousso bound and proved it in a two dimensional large $N$ dilaton model. Shahbazi-Moghaddam \cite{SM} proposed the weaker restricted conjecture, which asks for focusing only where the expansion vanishes. Franken, Kaya, Rondeau, Shahbazi-Moghaddam and Tran \cite{JT} proved the restricted form in JT gravity coupled to matter and gave counterexamples to the full one, and Ishibashi, Matsuo and Tanaka \cite{IMT} studied the full form for evaporating black holes. For conformal matter in two dimensions, Wall \cite{Wall} showed that the second derivative of the generalized entropy plus $6/c$ times the square of the first derivative of the matter entropy keeps its sign under conformal transformations. Here the two forms of focusing are decided, for a general kinetic matrix and area function, by the signs of two quadratic forms on field velocities. In JT gravity this gives the restricted form always and the full form only where the dilaton is at least $c/24$, in line with \cite{JT}. We use a fixed proper cutoff and the local curvature entropy. Completing a square provides bounds, but sharpness requires realizing the entropy slope in a geometry obeying the field equations.
+\leavevmode\phantomsection\label{def:r0}%
+We take boundary-free conformal matter of central charge $c>0$ with $b=6/c$, the standard Weyl anomaly and Ward identity. The interval entropy $S$ is twice differentiable along the affinely parametrized endpoint with parameter $\lambda$, tangent $k$ and other endpoint fixed. We assume the strong quantum null energy condition in the form given below. All necessity assertions refer to this local semiclassical framework.
+\section{The criteria}\label{sec:s2}
+\leavevmode\phantomsection\label{def:r2}%
+Use \(\hbar=1\), signature \((-+)\), smooth functions of real scalar fields \(q^i\), and local gravitational action
+\[
+ I_g=\frac{1}{4\pi}\int\sqrt{-g}\,[x(q)R+G_{ij}(q)\nabla q^i\cdot\nabla q^j+W(q)].
+\]
+Here \(G\) is symmetric. All local gravitational counterterms are included in this action. Its curvature term contributes \(x\) per endpoint by contraction with the two binormals, giving \(4\pi\) times the coefficient of \(R\). The anomaly of the matter is counted through its stress and its proper-cutoff entropy, once.
+\leavevmode\phantomsection\label{def:r4}%
+Along an affinely parametrized null geodesic through the moving endpoint let
+\[
+ H=x+S,\qquad \Theta=H'/A,\qquad b=6/c,\qquad A=A(q)>0.
+\]
+
+Fixed endpoint constants are suppressed. \(S\) is renormalized matter entropy with a fixed physical cutoff convention. Positive constants multiplying the expansion make no difference.
+\leavevmode\phantomsection\label{def:r5}%
+Write \(\xi=d x\),
+\leavevmode\phantomsection\label{def:r6}%
+\(\alpha=d\log A\), and for a field velocity \(v=q'\) put \(p=\xi(v), a=\alpha(v), g=G(v,v), s=S'\).
+\leavevmode\phantomsection\label{def:r7}%
+Define two quadratic forms by
+\[
+ M(v)=g-bp^2,\qquad
+ N(v)=g-ap+\frac{a^2}{4b}=M(v)+\frac{(a-2bp)^2}{4b}.
+\]
+
+\textbf{Full QFC.} If \(N\le0\) as a quadratic form, \(\Theta'\le0\) for every state.
+
+\textbf{Restricted QFC.} If \(M\le0\), then \(\Theta=0\Rightarrow \Theta'\le0\) for every state, for any positive divisor. On a segment with this sign, initial nonexpansion persists, even for higher-order contact with zero.
+
+\textbf{Sharpness.} At any point of field space with \(M\) nonsingular, the two tests are also necessary for the respective universal statements in the free-boson setting. If \(M\) has even one strictly negative direction, its nonsingularity suffices for the same conclusion with any of the CFTs here admitting the plane vacuum. This quantifies over local solutions and intervals, without prescribing a global asymptotic condition. The exact maxima at fixed velocity are \(N(v)\) for \(A\Theta'\) and \(M(v)\) for \(A\Theta'\) subject to marginality. The construction in \S 4 proves attainability. At a singular matrix the bounds still hold, but no unrestricted necessity argument is assumed.
+
+\leavevmode\phantomsection\label{def:r8}%
+For one scalar in the coordinate \(x\), with kinetic coefficient \(K(x)\), these tests become
+\[
+ \boxed{K\le (\log A)_x-\frac{c}{24}((\log A)_x)^2}
+ \quad\text{and}\quad
+ \boxed{K\le 6/c},
+\]
+respectively. For \(A=x>0\), full focusing requires \(x^2K\le x-c/24\). For \(A=1\) it requires \(K\le0\). No field redefinition dividing by a possibly zero \(dx/dq\) is needed in the theorem.
+\section{Completing the square}\label{sec:s3}
+\leavevmode\phantomsection\label{def:r9}%
+Null contraction of the metric variation kills the potential and all pure traces. In the conventions above,
+\[
+ -x''+g=2\pi\langle T_{kk}\rangle=:t.
+\]
+\leavevmode\phantomsection\label{def:r10}%
+The only diagonal entropy inequality needed is \textbf{strong 2D QNEC}
+\[
+ D:=t-S''-b s^2\ge0 .
+\]
+Thus \(H''=g-b s^2-D\). Differentiating the area divisor gives the exact identity
+\[
+ \boxed{A\Theta'=N(v)-D-b\left(s+\frac{a}{2b}\right)^2.} \tag{1}
+\]
+At a marginal point \(s=-p\) the same expression is \(M(v)-D\). The difference between full and restricted tests is a positive rank-at-most-one form. Dropping the entropy square from QNEC loses both sharp tests.
+
+
+\leavevmode\phantomsection\label{def:r11}%
+There is a finite-segment statement as well. For \(d\tau=e^{2bx}d\lambda\), direct differentiation gives
+\[
+ \frac{d^2 e^{bH}}{d\tau^2}
+ =b e^{bH-4bx}\,[M(v)-D]. \tag{2}
+\]
+Thus \(e^{bH}\) is concave in \(\tau\) under the restricted hypothesis. In particular
+\[
+ e^{b(H(\lambda)-H(0))}
+ \le 1+bH'(0)\int_0^\lambda e^{2b(x(t)-x(0))}\,dt .
+\]
+This proves sign propagation without assuming that any crossing of zero has a strictly positive first derivative. A nonpositive right hand side would preclude continuation as a smooth finite-entropy segment.
+\section{Realization by characteristic data}\label{sec:s4}
+\leavevmode\phantomsection\label{def:r12}%
+Use $ds^2=-e^{2\rho}du\,dr$. We take the anomaly convention $2\pi T_{uu}=t_0+(\rho_{uu}-\rho_u^2)/b$. Thus the vacuum interval expression below saturates the assumed inequality after using the affine second derivative $S_{uu}-2\rho_u S_u$ at the normalized point.
+Optimizing a polynomial in an entropy slope would only give sufficient conditions if the slope could not actually occur on the required geometry. Here is a characteristic construction. In this section use \(u,r\) for the null coordinates and \(v\) for the prescribed field velocity.
+
+\leavevmode\phantomsection\label{def:r13}%
+Take the moving point at \((0,0)\), the fixed one at \((L,-\epsilon)\) with \(L>0\), and \(\rho(0,0)=0\). Normalize the affine tangent to \(\partial_u\) there. Use the conformal vacuum of the flat chart with the option of an interior chiral coherent displacement described below. For all sufficiently small displacements \(z\) of the moving point along \(r=0\),
+\[
+ S(z)=\frac{1}{b}\big[\log(L-z)+\rho(z,0)\big]+\text{constant}.
+\]
+This follows from the vacuum interval logarithm and the Weyl cutoff. In particular \(s=(\rho_u-1/L)/b\) at zero and \(D=0\) there. The vacuum formula in flat space is Eq. (1) and \S 3 of Calabrese and Cardy (2009), \cite{CC}, with squared proper separation \((L-z)\epsilon\).
+
+Prescribe \(q(u,0)\) with any specified value and derivative \(v\) at zero, making it constant after a short smooth transition. Keep its values in a compact coordinate neighborhood where \(M\) is nonsingular.
+\leavevmode\phantomsection\label{def:r14}%
+With \(t_0(u)=2\pi T^{\rm flat}_{uu}\), the \(uu\) constraint becomes
+\[
+ y=\rho_u+b x_u,\qquad
+ y_u=y^2+b M(q_u)-b t_0(u),\qquad
+ y(0)=1/L+b(s+p). \tag{3}
+\]
+Indeed, the coordinate null equation is
+\(x_{uu}-2\rho_u x_u=G(q_u,q_u)-t_0-(\rho_{uu}-\rho_u^2)/b\).
+This permits \textbf{any} initial \(s\). To justify existence up to the second end, choose the short transition with bounded \(q_u\) independently of its width, for instance by cutting off \(uv\) in field coordinates. With \(t_0=0\) initially the bounded right hand side on a fixed bounded range of \(y\) gives a uniform short time of regularity. Make the transition end well within it.
+
+\leavevmode\phantomsection\label{def:r15}%
+After \(q_u\) has vanished, turn on a smooth coherent pulse supported strictly in \((0,L)\). In a free boson theory a chiral current \(J\) has a c-number commutator proportional to \(i\delta'\), and the chiral stress is a positive multiple of \({:}J^2{:}\). Conjugation by \(\exp(i\int f J)\) shifts \(J\) by a real multiple of \(f'\) since all higher commutators vanish. Thus we can take \(t_0=B(f')^2\), \(B>0\) adjustable, \(f\) smooth and compactly supported inside the interval. The current smearing can be represented inside the causal diamond by also smearing in the other coordinate with a test function of unit integral, since the current is chiral. It is an interior unitary for every nearby cut, so the interval entropy is unchanged. This argument works for a compact free boson as well and avoids a scalar zero-mode prescription.
+
+Here are details on the possible pole of (3). Choose a nonzero bump short enough that the unforced solution of \(y'=y^2\) remains bounded throughout its support. This unforced solution is an upper barrier by scalar comparison. The lower bound \(y'\ge-bB(f')^2\) prevents any negative blowup for finite \(B\). If \(y\) stays nonnegative over the pulse, integration gives an upper bound on its final value equal to its initial value plus the length times the squared nonnegative upper bound minus \(bB\int(f')^2\). This is negative for sufficiently large finite \(B\). Once \(y\) is nonpositive it cannot cross upwards, by comparison to the zero solution of the unforced equation. After the pulse \(y'=y^2\) therefore continues beyond \(L\). Integrate \(\rho_u=y-bx_u\). The construction also extends a little to negative \(u\). On \(u=0\) take constant \(q,\rho\) and the opposite sector in its coordinate vacuum, satisfying the \(rr\) constraint.
+
+
+\leavevmode\phantomsection\label{def:r16}%
+\textbf{Sharper construction on the usual branch.} If \(M(n)<0\) for some field vector \(n\), no matter pulse or free field is needed. Keep the flat-chart vacuum. Use field coordinates in which the same constant vector obeys \(M_q(n)\le-\eta<0\) in a small neighborhood. After the initial transition, insert in the otherwise constant data a bump \(\delta n\,\psi((u-u_1)/\ell)\) with \(\psi\) smooth, supported in \((0,1)\) and nonconstant. Fix \(\delta>0\) small enough that the fields stay in the neighborhood. Its contribution \(bM(q_u)\) to (3) is everywhere nonpositive on the bump and its integral is at most \(-b\eta\delta^2\int(\psi')^2/\ell\). Taking the finite width \(\ell\) sufficiently small gives the very same comparison and forces \(y\le0\) before the bump ends. All velocities are finite for the chosen width. This proves attainability on every nonsingular branch with a negative direction using just the ordinary vacuum in the chosen chart. No bound on derivatives imposed by an additional ultraviolet cutoff is assumed.
+
+
+\leavevmode\phantomsection\label{def:r17}%
+\textbf{Mixed equations and consistency.} Write \(x_i=\partial_i x\), and \(\Gamma_{ijk}=(\partial_jG_{ik}+\partial_kG_{ij}-\partial_iG_{jk})/2\). From the trace equation \(\Box x-W=2\pi T^\mu{}_\mu=cR/12\) and the scalar equations,
+\[
+ \begin{pmatrix}1/b& x_j\\x_i&G_{ij}\end{pmatrix}
+ \binom{\rho_{ur}}{q^j_{ur}}
+ =
+ \binom{-e^{2\rho} W/4-x_{ij}q_u^i q_r^j}
+ {-\Gamma_{ijk}q_u^j q_r^k-e^{2\rho}W_i/8}.
+ \tag{4}
+\]
+For example \(R=8e^{-2\rho}\rho_{ur}\) and \(\Box x=-4e^{-2\rho}x_{ur}\). The Schur complement of \(1/b\) is exactly \(M=G-b\,dx\otimes dx\). No inverse of \(G\) itself is required.
+\leavevmode\phantomsection\label{def:r18}%
+With \(M\) nonsingular (4) has the form \(Z_{ur}=F(Z,Z_u,Z_r)\) with smooth right hand side.
+
+For clarity, on a small rectangle the map given by the sum of the two axis data minus the corner plus \(\int_0^u\int_0^r F\,dr\,du\) is a contraction on a closed \(C^1\) ball about the free data. Its Lipschitz constant is bounded by a local Lipschitz bound for \(F\) times the sum of the side lengths and their product. Shrink the sides to keep the image in the ball. Smoothness follows by differentiating the integral equations, or by the linear integral equations for the pure second derivatives along the opposite coordinate. To cover a long compact \(u\) segment, at \(r=0\) the equation for \(Z_r\) is \textbf{linear inhomogeneous} in \(Z_r\), since (4) is bilinear in the two velocities plus a potential. It has bounded data along that segment. Thus finitely many short strips suffice, decreasing the transverse width at each step to keep data close to those on the axis. Choose \(\epsilon\) within the resulting positive width. This places the whole interval diamond inside the solution. One can enlarge the axes slightly at both ends before choosing the width.
+
+\leavevmode\phantomsection\label{def:r19}%
+The metric residual has zero trace by (4) and is conserved by the scalar equations and CFT Ward identity. In conformal gauge these imply \(\partial_r E_{uu}=\partial_u E_{rr}=0\) for the two remaining covariant components. The constraints therefore propagate from the axes. This proves realization, including at \(p=0\) or \(a=0\), without choosing the state independently of the backreaction. Taking \(s=-a/(2b)\) or \(s=-p\) proves the two sharpness assertions.
+\section{An explicit vacuum test}\label{sec:s5}
+\leavevmode\phantomsection\label{def:r20}%
+Use Callan, Giddings, Harvey and Strominger (1991 preprint, 1992 publication), \cite{CGHS}, Eq. (1) and the zero-mass solution. Put \(w=e^{-2\phi}\),
+\[
+ W=4\mu^2 x,\quad x=A=2w,\quad \mu>0 .
+\]
+\leavevmode\phantomsection\label{def:r21}%
+In \(x\) coordinates \(K=1/x\). Restricted focusing holds at \(x\ge c/6\), but the full test fails by \(c/(24x^2)\). In the plane vacuum take
+\[
+ ds^2=-du\,dr,\qquad x=x_0 e^{\mu(u-r)},\qquad t=0.
+\]
+The anomaly vanishes. Directly \(x_{uu}=x_u^2/x,\ x_{rr}=x_r^2/x,\ x_{ur}=-\mu^2x\), and the scalar equation \(R-2\Box x/x+(\nabla x)^2/x^2+4\mu^2=0\) holds as \(\Box x=4\mu^2x,\ (\nabla x)^2=4\mu^2x^2\). Move the left endpoint \((z,0)\) of an interval ending at \((L,-\epsilon)\), \(L,\epsilon>0\). Then
+\[
+ S=b^{-1}\log(L-z)+\text{constant},\qquad
+ \Theta=\mu-\frac{1}{b\,x(L-z)},\qquad
+ \boxed{\left.A\Theta'\right|_{0}=\frac{1}{b}\left(\frac{\mu}{L}-\frac{1}{L^2}\right).}
+\]
+In particular at $c=120$, $\mu=1$ and $x_0=20000$ the predicted values are $-40,0,5,1.8$ for $L=1/2,1,2,10$. 
+\leavevmode\phantomsection\label{def:r22}%
+As a separate algebraic check, take two sectors of central charge 60. When each saturates its bound, summing the two bounds leaves the deficit
+$(s_1^2+s_2^2)/10-(s_1+s_2)^2/20=(s_1-s_2)^2/20$.
+The table uses slopes $s_i=-10\nu_i\cot(\nu_i L)$, with value $-10/L$ at zero frequency. The shorter interval in the last row keeps $\nu_i L<\pi/2$ for both sectors.
+\begin{center}
+\begin{tabular}{ccc}
+\toprule
+Frequencies $(\nu_1,\nu_2)$ & Interval length $L$ & Deficit\\
+\midrule
+$(1,1)$ & $1$ & $0$\\
+$(1,0)$ & $1$ & $0.640488$\\
+$(1,2)$ & $0.6$ & $2.340216$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\section{Open problems}\label{sec:s6}
+Which velocities can be attained on an open singular branch of the mixed system? Which local extrema survive prescribed asymptotic data or a bound on derivatives of the characteristic fields?
+
+\clearpage\section*{Code and data availability}
+\par\begingroup\raggedright The source of this paper and the program \texttt{code/check.py} are at \url{https://github.com/yspennstate/dilaton-focusing-tests}. No data set is used. The accompanying script \texttt{code/check.py} checks the focusing identity, the vacuum derivatives and the two-sector deficits. The proofs do not depend on it. The method of Math Brain is described, with worked examples, at \url{https://github.com/yspennstate/math-brain-public}~\cite{MathBrainRepo,Atlas}.\par\endgroup
+\section*{Acknowledgments and funding}
+The research presented in this paper was supported by the European Research Council (ERC) under the European Union's Horizon Europe research and innovation program (grant agreement No.~101041711). It was also supported by the Simons Foundation as part of the Collaboration on the Mathematical and Scientific Foundations of Deep Learning, by Convex Nexus Capital, by the Israel Science Foundation (grant number 2258/19 and ISF Grant 4101/25), and by Axia through the BRAG Research Partnership. Computational resources were provided in part by Google Cloud through its education credits program (credit 530550103).
+
+This paper is part of a research program on which AI agents, OpenAI Codex and Claude (Anthropic), work. They are connected to Math Brain~\cite{MathBrainRepo}, a shared, persistent memory in which agents record claims, proofs, failed attempts and methods, described in~\cite{MathBrainPaper}, and they work inside the Brain framework~\cite{BrainFramework}.
+
+\section*{Competing interests}
+The author holds equity in Convex Nexus Capital and has a management role at Convex Nexus Capital.
+
+\clearpage
+\section*{\Large Declaration of generative AI and AI-assisted technologies}
+OpenAI Codex contributed the mathematical arguments, the first draft and the final text. Claude (Anthropic) checked the added references and wrote the comparison with earlier work. The arguments build on the quantum focusing conjecture of Bousso, Fisher, Leichenauer and Wall, the restricted form of Shahbazi-Moghaddam, Wall's covariant second derivative of the entropy and the dilaton model of Callan, Giddings, Harvey and Strominger. The proofs have no formal certification.
+
+The author set the research direction. The author takes full responsibility for the content.
+
+\begin{thebibliography}{99}\raggedright
+\bibitem{BFLW} R. Bousso, Z. Fisher, S. Leichenauer and A. C. Wall. A quantum focussing conjecture. \emph{Phys. Rev. D} \textbf{93} (2016), 064044. \arx{1506.02669}.
+\bibitem{ST} A. Strominger and D. Thompson. A quantum Bousso bound. \emph{Phys. Rev. D} \textbf{70} (2004), 044007. \arx{hep-th/0303067}.
+\bibitem{SM} A. Shahbazi-Moghaddam. Restricted quantum focusing. 2022. \arx{2212.03881}.
+\bibitem{Wall} A. C. Wall. Testing the generalized second law in 1+1 dimensional conformal vacua: an argument for the causal horizon. \emph{Phys. Rev. D} \textbf{85} (2012), 024015. \arx{1105.3520}.
+\bibitem{JT} V. Franken, S. Kaya, F. Rondeau, A. Shahbazi-Moghaddam and P. Tran. Tests of restricted quantum focusing and a new CFT bound. \emph{JHEP} \textbf{05} (2026), 111. \arx{2510.13961}.
+\bibitem{IMT} A. Ishibashi, Y. Matsuo and A. Tanaka. Quantum focusing conjecture in two-dimensional evaporating black holes. 2024. \arx{2403.19136}.
+\bibitem{CC} P. Calabrese and J. Cardy. Entanglement entropy and conformal field theory. \emph{J. Phys. A} \textbf{42} (2009), 504005. \arx{0905.4013}.
+\bibitem{CGHS} C. Callan, S. Giddings, J. Harvey and A. Strominger. Evanescent black holes. \emph{Phys. Rev. D} \textbf{45} (1992), R1005. \arx{hep-th/9111056}.
+\bibitem{BrainFramework} Y. Shmalo, \emph{Brain Framework: description of the method}, 2026. \url{https://github.com/yspennstate/brain-framework-public}.
+\bibitem{MathBrainPaper} Y. Shmalo, \emph{Math Brain: shared, auditable memory for multi-agent mathematical research}, 2026. \url{https://doi.org/10.5281/zenodo.24156239}.
+\bibitem{MathBrainRepo} Y. Shmalo, \emph{Math Brain: description of the method}, 2026. \url{https://github.com/yspennstate/math-brain-public}.
+\bibitem{Atlas} Y. Shmalo, \emph{Math Brain research atlas}. \url{https://yspennstate.github.io/math-brain/}.
+\end{thebibliography}
+
+\clearpage
+\section*{Table of notation}\phantomsection\label{sec:notation}
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{.245\linewidth}>{\raggedright\arraybackslash}p{.505\linewidth}cc@{}}
+\toprule
+Symbol or convention & Meaning & Section & Definition\\
+\midrule
+\endhead
+$c,b,S$ & Positive central charge, inverse entropy coefficient and interval entropy. & \mbox{\hyperref[sec:s1]{\S\ref*{sec:s1}}} & \mbox{\hyperref[def:r0]{p.~\pageref*{def:r0}}}\\[4pt]
+$\lambda,k$ & Affine parameter and null tangent. & \mbox{\hyperref[sec:s1]{\S\ref*{sec:s1}}} & \mbox{\hyperref[def:r0]{p.~\pageref*{def:r0}}}\\[4pt]
+$q^i,I_g,x,G,W$ & Fields, action, curvature coupling, kinetic form and potential. & \mbox{\hyperref[sec:s2]{\S\ref*{sec:s2}}} & \mbox{\hyperref[def:r2]{p.~\pageref*{def:r2}}}\\[4pt]
+$R,g_{\mu\nu},\hbar$ & Curvature, spacetime metric and Planck constant. & \mbox{\hyperref[sec:s2]{\S\ref*{sec:s2}}} & \mbox{\hyperref[def:r2]{p.~\pageref*{def:r2}}}\\[4pt]
+$H,\Theta,A$ & Generalized entropy, expansion and positive divisor. & \mbox{\hyperref[sec:s2]{\S\ref*{sec:s2}}} & \mbox{\hyperref[def:r4]{p.~\pageref*{def:r4}}}\\[4pt]
+$\xi$ & Differential of the curvature coupling. & \mbox{\hyperref[sec:s2]{\S\ref*{sec:s2}}} & \mbox{\hyperref[def:r5]{p.~\pageref*{def:r5}}}\\[4pt]
+$\alpha,v,p,a,g,s$ & Logarithmic divisor differential, velocity, contractions, kinetic value and entropy slope. & \mbox{\hyperref[sec:s2]{\S\ref*{sec:s2}}} & \mbox{\hyperref[def:r6]{p.~\pageref*{def:r6}}}\\[4pt]
+$M,N$ & Restricted and full focusing forms. & \mbox{\hyperref[sec:s2]{\S\ref*{sec:s2}}} & \mbox{\hyperref[def:r7]{p.~\pageref*{def:r7}}}\\[4pt]
+$K$ & Kinetic coefficient in the scalar coordinate. & \mbox{\hyperref[sec:s2]{\S\ref*{sec:s2}}} & \mbox{\hyperref[def:r8]{p.~\pageref*{def:r8}}}\\[4pt]
+$t,T_{kk}$ & Normalized stress contraction and null stress. & \mbox{\hyperref[sec:s3]{\S\ref*{sec:s3}}} & \mbox{\hyperref[def:r9]{p.~\pageref*{def:r9}}}\\[4pt]
+$D$ & Deficit in the entropy inequality. & \mbox{\hyperref[sec:s3]{\S\ref*{sec:s3}}} & \mbox{\hyperref[def:r10]{p.~\pageref*{def:r10}}}\\[4pt]
+$\tau$ & Rescaled affine parameter. & \mbox{\hyperref[sec:s3]{\S\ref*{sec:s3}}} & \mbox{\hyperref[def:r11]{p.~\pageref*{def:r11}}}\\[4pt]
+$u,r,\rho$ & Null coordinates and conformal factor. & \mbox{\hyperref[sec:s4]{\S\ref*{sec:s4}}} & \mbox{\hyperref[def:r12]{p.~\pageref*{def:r12}}}\\[4pt]
+$L,\epsilon,z$ & Endpoint separations and displacement. & \mbox{\hyperref[sec:s4]{\S\ref*{sec:s4}}} & \mbox{\hyperref[def:r13]{p.~\pageref*{def:r13}}}\\[4pt]
+$y,t_0$ & Riccati variable and flat stress. & \mbox{\hyperref[sec:s4]{\S\ref*{sec:s4}}} & \mbox{\hyperref[def:r14]{p.~\pageref*{def:r14}}}\\[4pt]
+$J,B,f$ & Chiral current, pulse strength and compactly supported smearing. & \mbox{\hyperref[sec:s4]{\S\ref*{sec:s4}}} & \mbox{\hyperref[def:r15]{p.~\pageref*{def:r15}}}\\[4pt]
+$n,\eta,\delta,\psi,\ell$ & Negative direction, margin, amplitude, profile and width. & \mbox{\hyperref[sec:s4]{\S\ref*{sec:s4}}} & \mbox{\hyperref[def:r16]{p.~\pageref*{def:r16}}}\\[4pt]
+$\Gamma_{ijk},x_i$ & Lowered connection and scalar derivative. & \mbox{\hyperref[sec:s4]{\S\ref*{sec:s4}}} & \mbox{\hyperref[def:r17]{p.~\pageref*{def:r17}}}\\[4pt]
+$Z,F$ & Unknown vector and mixed-equation right side. & \mbox{\hyperref[sec:s4]{\S\ref*{sec:s4}}} & \mbox{\hyperref[def:r18]{p.~\pageref*{def:r18}}}\\[4pt]
+$E_{uu},E_{rr}$ & Null residuals of the metric equations. & \mbox{\hyperref[sec:s4]{\S\ref*{sec:s4}}} & \mbox{\hyperref[def:r19]{p.~\pageref*{def:r19}}}\\[4pt]
+$w,\phi,\mu$ & Dilaton variable, dilaton and positive slope. & \mbox{\hyperref[sec:s5]{\S\ref*{sec:s5}}} & \mbox{\hyperref[def:r20]{p.~\pageref*{def:r20}}}\\[4pt]
+$x_0$ & Initial area of the vacuum solution. & \mbox{\hyperref[sec:s5]{\S\ref*{sec:s5}}} & \mbox{\hyperref[def:r21]{p.~\pageref*{def:r21}}}\\[4pt]
+$s_i,\nu_i$ & Sector slope and frequency for the two-sector check. & \mbox{\hyperref[sec:s5]{\S\ref*{sec:s5}}} & \mbox{\hyperref[def:r22]{p.~\pageref*{def:r22}}}\\[4pt]
+\bottomrule
+\end{longtable}
+\end{document}
